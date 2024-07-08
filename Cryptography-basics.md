@@ -23,7 +23,7 @@ This library makes use of cryptographic functions and bundles packets for the us
 
 ## Signature
 
-In cybersecurity one of the oldest issues was someone intercepting your message and altering it. In modern cryptography, this is solved with a so-called "signature", which is basically a very long string which uses the sender's secret key and the original message. On arrival to the receiver, the sender's private key is used to validate the original message.
+In cybersecurity one of the oldest issues was someone intercepting your message and altering it. In modern cryptography, this is solved with a so-called "signature", which is basically a very long string which uses the sender's secret key and the original message. On arrival to the receiver, the sender's public key is used to validate the original message.
 
 ## Idempotency and time-stamping
 
